@@ -1,0 +1,5 @@
+[
+  {"domain":"flipkart.com","code":"FIRST10","desc":"Flat ₹10 off on first order"},
+  {"domain":"amazon.in","code":"SAVE10","desc":"₹10 discount on eligible items"},
+  {"domain":"*","code":"WELCOME1","desc":"Universal test coupon"}
+]

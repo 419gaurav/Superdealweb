@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SuperDeals</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>SuperDeals Dashboard</h2>
+
+    <div class="section">
+      <label>Affiliate ID:</label>
+      <input type="text" id="affiliateId" placeholder="Enter your affiliate ID">
+      <button id="saveAffiliate">Save</button>
+    </div>
+
+    <div class="section">
+      <label>Add App URL for Earning:</label>
+      <input type="text" id="appUrl" placeholder="https://play.google.com/...">
+      <button id="addAppUrl">Add</button>
+    </div>
+
+    <div class="section">
+      <h3>App Earning Links:</h3>
+      <ul id="appLinksList"></ul>
+    </div>
+
+    <div class="section">
+      <h3>Auto Refresh Status:</h3>
+      <div id="refreshStatus">Checking...</div>
+    </div>
+
+    <div class="section">
+      <button id="findCouponsBtn">Find Coupons for Current Site</button>
+      <ul id="couponResults"></ul>
+    </div>
+  </div>
+
+<script src="popup.js"></script>
+</body>
+</html>
